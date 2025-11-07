@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(105, 9, 9);
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 10rem;
+  margin-top: 3rem;
+}
+
+.artery img,
+.malenia img {
+  width: 23rem;
+  height: 30rem;
+  border-radius: 20px;
+  box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.652);
+  transition: all 0.3s ease;
+  object-fit: cover;
+}
+.wish-text:hover {
+  box-shadow: 0 0 10px rgb(15, 175, 255);
+  color: rgb(111, 44, 255);
+  background-color: rgb(6, 4, 23);
+}
+
+.music-text2:hover,
+.music-text:hover {
+  box-shadow: 0 0 25px rgb(0, 0, 0);
+  color: rgb(255, 10, 10);
+  background-color: rgb(33, 24, 24);
+}
+
+main img:hover,
+.artery img:hover,
+.malenia img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgb(15, 175, 255);
+}
+
+.main-image {
+  margin-top: 0;
+  width: 37rem;
+  height: 37rem;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgb(255, 7, 7);
+}
+
+.main-image:hover {
+  transform: rotate(5deg) scale(1.05);
+  box-shadow: 0 0 15px rgb(16, 171, 255);
+}
+.main-pic {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0rem;
+  text-decoration: none;
+}
+
+p {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-top: 1.5rem;
+  letter-spacing: 0.1rem;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+a {
+  text-decoration: none;
+}
+p:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgb(68, 166, 211);
+}
+p {
+  border: 0.2rem solid rgb(0, 0, 0);
+  border-radius: 20px;
+  padding: 1rem 3rem;
+  font-weight: 300;
+  color: rgb(255, 255, 255);
+  transition: all 0.3s ease;
+}
+.hermione {
+  background-color: rgb(69, 11, 122);
+}
+.malenia-text {
+  background-color: rgb(151, 2, 2);
+}
+.eowyn-text {
+  background-color: rgba(211, 71, 6, 0.979);
+}
+.artery-text {
+  background-color: rgb(122, 8, 113);
+}
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15rem;
+  margin-top: 3rem;
+}
+main img {
+  width: 40rem;
+  height: 40rem;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.652);
+  transition: all 0.3s ease;
+  object-fit: cover;
+}
+.wish {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hermionepic,
+.eowyn {
+  margin-top: 2rem;
+}
+
+.maleniapic,
+.artery {
+  margin-top: 9rem;
+}
+
+.music {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+
+.music-text {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 500;
+  border: 0.2rem solid rgb(15, 11, 11);
+  border-radius: 20px;
+  background-color: rgb(151, 2, 2);
+  color: rgba(233, 235, 255, 0.836);
+  padding: 1rem 2rem;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.music-text2 {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.7rem;
+  font-weight: 500;
+  border: 0.2rem solid rgb(15, 11, 11);
+  border-radius: 30px;
+  background-color: rgb(151, 2, 2);
+  color: rgba(233, 235, 255, 0.836);
+  padding: 1rem 2rem;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.wish {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+.wish-text {
+  position: absolute;
+  top: 84%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.6rem;
+  font-weight: 600;
+  border: 0.2rem solid rgb(1, 1, 31);
+  border-radius: 40px;
+  background-color: rgb(97, 29, 243);
+  color: rgba(14, 8, 28, 0.836);
+  padding: 1rem 2rem;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.hb {
+  border: 0.2rem solid rgb(0, 0, 0);
+  padding: 1.2rem 8rem;
+  border-radius: 20px;
+  background-color: rgb(3, 4, 31);
+  text-decoration: none;
+}
+
+.trilogy {
+  display: flex;
+  position: absolute;
+  gap: 3rem;
+  bottom: 8%;
+  left: 4%;
+}
+
+.hobbit {
+  top: 8%;
+  left: 4%;
+}
+.hobbit img:hover {
+  box-shadow: 0 0 25px rgb(0, 255, 21);
+}
+
+.movie {
+  position: relative;
+}
+
+.trilogy img {
+  width: 10rem;
+  height: 13rem;
+}
+
+footer {
+  align-items: center;
+  margin-top: 0.8rem;
+  border: 0.2rem solid black;
+  font-size: 1.5rem;
+  border-radius: 20px;
+  padding: 0.3rem 3rem;
+  background-color: rgb(3, 4, 31);
+  color: rgb(29, 108, 255);
+}
+
+@media only screen and (max-width: 70rem) {
+  body {
+    max-width: 649px;
+    margin: 0 auto;
+  }
+  header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5rem;
+    margin-top: 1rem;
+  }
+
+  .hermionepic,
+  .eowyn {
+    margin-top: 3rem;
+  }
+  .maleniapic,
+  .artery {
+    margin-top: 3rem;
+  }
+  main {
+    flex-direction: column;
+    gap: 6rem;
+    margin-top: 8rem;
+  }
+
+  .music-text {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+  }
+  .music-text2 {
+    top: 65%;
+    left: 50%;
+  }
+}
+@media only screen and (min-width: 70rem) and (max-width: 90rem) {
+  html {
+    zoom: 0.85;
+  }
+}
